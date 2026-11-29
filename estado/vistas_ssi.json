@@ -45,9 +45,11 @@
    "nota": "existía al sembrar"
   },
   "79893df9c84e0bd165be": {
-   "visto": "2026-11-18",
-   "historia": null,
-   "nota": "existía al sembrar"
+   "visto": "2026-11-29",
+   "historia": "SSI_20261129_goteo_79893df9.mp4",
+   "origen": "goteo",
+   "story_id": "18643572049062641",
+   "fb_post_id": "2184724645459585"
   },
   "0bef09f5ae56b5466ed2": {
    "visto": "2026-11-18",
@@ -102,5 +104,5 @@
    "nota": "existía al sembrar"
   }
  },
- "ultima_publicacion": "2026-11-26T16:04:43Z"
+ "ultima_publicacion": "2026-11-29T16:04:27Z"
 }
