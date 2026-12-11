@@ -34,9 +34,11 @@
    "fb_post_id": "1468394334834486"
   },
   "d4780a187edb32163278": {
-   "visto": "2026-11-18",
-   "historia": null,
-   "nota": "existía al sembrar"
+   "visto": "2026-12-11",
+   "historia": "SSI_20261211_goteo_d4780a18.mp4",
+   "origen": "goteo",
+   "story_id": "18197818051407594",
+   "fb_post_id": "1081186684933156"
   },
   "2c13f7debb650e274161": {
    "visto": "2026-11-20",
@@ -110,5 +112,5 @@
    "nota": "existía al sembrar"
   }
  },
- "ultima_publicacion": "2026-12-08T18:34:21Z"
+ "ultima_publicacion": "2026-12-11T16:02:25Z"
 }
